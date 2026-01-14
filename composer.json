@@ -1,0 +1,33 @@
+{
+    "name": "everton/cerbero-sample",
+    "description": "Example web application using Cerbero.",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "c:/users/everton/desktop/cerbero/cerbero.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "Everton da Rosa",
+            "email": "everton3x@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "c:/users/everton/desktop/cerbero"
+        }
+    ],
+    "require": {
+        
+    },
+    "require-dev": {
+        "everton3x/cerbero": "*"
+    }
+}

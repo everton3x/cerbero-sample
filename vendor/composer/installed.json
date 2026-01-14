@@ -1,0 +1,39 @@
+{
+    "packages": [
+        {
+            "name": "everton3x/cerbero",
+            "version": "dev-main",
+            "version_normalized": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "c:/users/everton/desktop/cerbero",
+                "reference": "4fb623620cf72eda72131c30dc2d500977f62778"
+            },
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cerbero\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Everton da Rosa",
+                    "email": "everton3x@gmail.com"
+                }
+            ],
+            "description": "Autenticação e autorização centralizada para aplicações web.",
+            "transport-options": {
+                "relative": false
+            },
+            "install-path": "../everton3x/cerbero"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": [
+        "everton3x/cerbero"
+    ]
+}
